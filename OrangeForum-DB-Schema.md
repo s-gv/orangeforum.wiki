@@ -8,7 +8,7 @@ Domains
 
 - `no_regular_signup_msg` is shown to the user if regular signup (by clicking on the sign-up button) is disabled and the user attempts to sign-up.
 - `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups. This is to prevent abuse from bots and to allow only trusted people to signup.
-- `edit_window` is the number of minutes after posting a topic / comment during which it can be edited.
+- `edit_window` is the number of minutes after posting a topic / comment during which it can be edited by non-mod / non-admin users.
 
 Users
 -----
