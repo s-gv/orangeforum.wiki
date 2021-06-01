@@ -53,9 +53,9 @@ Mods
 Admins
 ------
 
-| id | user_id | category_id | created_at |
-| -- | ------- | ----------- | ---------- |
-| 13 | 1       | 21          | 1-Apr-21   |
+| id | user_id | domain_id | created_at |
+| -- | ------- | --------- | ---------- |
+| 13 | 1       | 1         | 1-Apr-21   |
 
 White-listed users
 ------------------
