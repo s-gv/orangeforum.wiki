@@ -1,9 +1,10 @@
 Domains
 -------
 
-| id | domain      |
-| -- | ----------- |
-| 1  | example.com |
+| id | domain        | is_default |
+| -- | ------------- | ---------- |
+| 1  | example.com   | False      |
+| 2  | forum.acad.ac | True       |
 
 Users
 -----
