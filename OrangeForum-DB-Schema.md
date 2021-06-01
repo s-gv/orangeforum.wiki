@@ -64,12 +64,14 @@ White-listed users
 | -- | ------- | ----------- | ---------- |
 | 92 | 1       | 21          | 12-Apr-21  |
 
-Group subscriptions
--------------------
+Category subscriptions
+----------------------
 
 | id | user_id | topic_id | unsub_token | created_at |
 | -- | ------- | -------- | ----------- | ---------- |
 | 94 | 1       | 32       | fasdjl      | 30-Apr-21  |
+
+If a new topic is created, then all those subscribed to that category get an e-mail notification.
 
 Topic subscriptions
 -------------------
@@ -77,6 +79,9 @@ Topic subscriptions
 | id | user_id | topic_id | unsub_token | created_at |
 | -- | ------- | -------- | ----------- | ---------- |
 | 94 | 1       | 32       | tyiuyiut    | 30-Apr-21  |
+
+If a comment is posted on a tapic, then those subscribed to that topic get an e-mail notification.
+When a user creates a topic, he is automatically subscribed to that topic (but he can choose to unsubscribe).
 
 Extra notes
 -----------
