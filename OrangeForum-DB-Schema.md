@@ -105,3 +105,4 @@ Config
 | enable_comment_autosub      | True      |
 | enable_group_sub            | True      |
 | enable_anon_domain_creation | False     |
+| enable_regular_signup       | True      |
