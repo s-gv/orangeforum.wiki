@@ -37,3 +37,11 @@ Comments
 | id | content | user_id | topic_id | is_sticky | archived_at | created_at | updated_at | 
 | -- | ------- | ------- | -------- | --------- | ----------- | ---------- | ---------- |
 | 46 | Halo    | 1       | 32       | False     | NULL        | 1-May-21   | 2-May-21   |
+
+Sub-comments
+------------
+
+| id | content | user_id | comment_id | archived_at | created_at | updated_at |
+| -- | ------- | ------- | ---------- | ----------- | ---------- | ---------- |
+| 89 | Yeppie  | 1       | 46         | NULL        | 3-May-21   | 4-May-21   |
+
