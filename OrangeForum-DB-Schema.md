@@ -1,5 +1,3 @@
-OrangeForum DB Schema
-
 Domains
 -------
 
