@@ -15,3 +15,10 @@ Groups
 | 21 | off topic | misc discussions |            | 2         |  False        | False      | False       | NULL        | 10-Jan-21  | 12-Jan-21  |
 
 - `is_restricted` means only white-listed users can post / comment.
+
+Topics
+------
+
+| id | title      | content | user_id | group_id | is_sticky | is_readonly | num_comments | activity_at | archived_at | created_at | updated_at |
+| -- | ---------- | ------- | ------- | -------- | --------- | ----------- | ------------ | ----------- | ----------- | ---------- | ---------- |
+| 32 | Topic name | tada    | 1       | 1        | False     | False       | 2            | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
