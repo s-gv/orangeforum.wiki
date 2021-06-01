@@ -88,3 +88,11 @@ Extra notes
 | 41 | privacy | policy  | /priv  | 21-May-21  | 22-May-21  |
 
 The extra notes appear as links at the bottom of the page.
+
+Config
+------
+
+| key       | value     |
+| --------- | --------- |
+| smtp_host | localhost |
+| smtp_pass | my_passwd |
