@@ -1,13 +1,14 @@
 Domains
 -------
 
-| id | domain        | is_default | forum_name | is_regular_signup_enabled | no_regular_signup_msg | signup_token | is_readonly | enable_group_sub | enable_topic_autosub | enable_comment_autosub |
-| -- | ------------- | ---------- | ---------- | ------------------------- | --------------------- | ------------ | ----------- | ---------------- | -------------------- | ---------------------- |
-| 1  | example.com   | False      | ExForo     | True                      |                       |              | False       | True             | True                 | True                   |
-| 2  | forum.acad.ac | True       | AcadForum  | False                     | Contact prof@acad.edu | ddbqeww      | False       | True             | True                 | True                   |
+| id | domain        | is_default | forum_name | edit_window | is_regular_signup_enabled | no_regular_signup_msg | signup_token | is_readonly | enable_group_sub | enable_topic_autosub | enable_comment_autosub |
+| -- | ------------- | ---------- | ---------- | ----------- | ------------------------- | --------------------- | ------------ | ----------- | ---------------- | -------------------- | ---------------------- |
+| 1  | example.com   | False      | ExForo     | 20          | True                      |                       |              | False       | True             | True                 | True                   |
+| 2  | forum.acad.ac | True       | AcadForum  | 15          | False                     | Contact prof@acad.edu | ddbqeww      | False       | True             | True                 | True                   |
 
 - `no_regular_signup_msg` is shown to the user if regular signup (by clicking on the sign-up button) is disabled and the user attempts to sign-up.
 - `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups. This is to prevent abuse from bots and to allow only trusted people to signup.
+- `edit_window` is the number of minutes after posting a topic / comment during which it can be edited.
 
 Users
 -----
