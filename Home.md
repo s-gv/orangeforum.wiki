@@ -66,3 +66,25 @@ White-listed users
 | -- | ------- | -------- | ---------- |
 | 92 | 1       | 21       | 12-Apr-21  |
 
+Group subscriptions
+-------------------
+
+| id | user_id | topic_id | unsub_token | created_at |
+| -- | ------- | -------- | ----------- | ---------- |
+| 94 | 1       | 32       | fasdjl      | 30-Apr-21  |
+
+Topic subscriptions
+-------------------
+
+| id | user_id | topic_id | unsub_token | created_at |
+| -- | ------- | -------- | ----------- | ---------- |
+| 94 | 1       | 32       | fasdjl      | 30-Apr-21  |
+
+Extra notes
+-----------
+
+| id | name    | content | url    | created_at | updated_at |
+| -- | ------- | ------- | ------ | ---------- | ---------- |
+| 41 | privacy | policy  | /priv  | 21-May-21  | 22-May-21  |
+
+The extra notes appear as links at the bottom of the page.
