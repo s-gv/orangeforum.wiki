@@ -30,3 +30,10 @@ Topics
 | id | title      | content | user_id | group_id | is_sticky | is_readonly | num_comments | activity_at | archived_at | created_at | updated_at |
 | -- | ---------- | ------- | ------- | -------- | --------- | ----------- | ------------ | ----------- | ----------- | ---------- | ---------- |
 | 32 | Topic name | tada    | 1       | 1        | False     | False       | 2            | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
+
+Comments
+--------
+
+| id | content | user_id | topic_id | is_sticky | archived_at | created_at | updated_at | 
+| -- | ------- | ------- | -------- | --------- | ----------- | ---------- | ---------- |
+| 46 | Halo    | 1       | 32       | False     | NULL        | 1-May-21   | 2-May-21   |
