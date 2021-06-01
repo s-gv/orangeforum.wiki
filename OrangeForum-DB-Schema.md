@@ -6,8 +6,8 @@ Domains
 | 1  | example.com   | False      | ExForo     | True                      |                       |              | False       | True             | True                 | True                   |
 | 2  | forum.acad.ac | True       | AcadForum  | False                     | Contact prof@acad.edu | ddbqeww      | False       | True             | True                 | True                   |
 
-- `no_regular_signup_msg` is shown to the user if regular signup is disabled and the user attempts to sign-up.
-- `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups.
+- `no_regular_signup_msg` is shown to the user if regular signup (by clicking on the sign-up button) is disabled and the user attempts to sign-up.
+- `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups. This is to prevent abuse from bots and to allow only trusted people to signup.
 
 Users
 -----
