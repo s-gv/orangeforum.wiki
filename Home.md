@@ -21,7 +21,8 @@ Groups
 | -- | ---------- | --------- | ---------------- | ---------- | --------- | ------------- | ---------- | ----------- | ----------- | ---------- | ---------- |
 | 21 | 1          | off topic | misc discussions |            | 2         |  False        | False      | False       | NULL        | 10-Jan-21  | 12-Jan-21  |
 
-- `is_restricted` means only white-listed users can post / comment.
+- `is_restricted` means only white-listed users can write posts / comments.
+- `is_private` means only white-listed users can read / write posts / comments.
 
 Topics
 ------
