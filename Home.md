@@ -78,7 +78,7 @@ Topic subscriptions
 
 | id | user_id | topic_id | unsub_token | created_at |
 | -- | ------- | -------- | ----------- | ---------- |
-| 94 | 1       | 32       | fasdjl      | 30-Apr-21  |
+| 94 | 1       | 32       | tyiuyiut    | 30-Apr-21  |
 
 Extra notes
 -----------
