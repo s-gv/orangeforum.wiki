@@ -58,3 +58,11 @@ Admins
 | id | user_id | group_id | created_at |
 | -- | ------- | -------- | ---------- |
 | 13 | 1       | 21       | 1-Apr-21   |
+
+White-listed users
+------------------
+
+| id | user_id | group_id | created_at |
+| -- | ------- | -------- | ---------- |
+| 92 | 1       | 21       | 12-Apr-21  |
+
