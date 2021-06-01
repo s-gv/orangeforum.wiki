@@ -26,9 +26,9 @@ Categories
 Topics
 ------
 
-| id | title      | content | user_id | category_id | is_sticky | is_readonly | num_comments | activity_at | archived_at | created_at | updated_at |
-| -- | ---------- | ------- | ------- | ----------- | --------- | ----------- | ------------ | ----------- | ----------- | ---------- | ---------- |
-| 32 | Topic name | tada    | 1       | 21          | False     | False       | 2            | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
+| id | title      | content | user_id | category_id | is_sticky | is_readonly | num_comments | num_views | activity_at | archived_at | created_at | updated_at |
+| -- | ---------- | ------- | ------- | ----------- | --------- | ----------- | ------------ | --------- | ----------- | ----------- | ---------- | ---------- |
+| 32 | Topic name | tada    | 1       | 21          | False     | False       | 2            | 603       | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
 
 Comments
 --------
