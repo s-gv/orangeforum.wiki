@@ -101,6 +101,14 @@ Extra notes
 
 The extra notes appear as links at the bottom of the page.
 
+Banned IPS
+----------
+
+| id | domain_id | ip           | created_at |
+| -- | --------- | ------------ | ---------- |
+| 48 | 1         | 194.2.3.*    | 30-Apr-21  |
+
+
 Config
 ------
 
