@@ -1,11 +1,12 @@
 Domains
 -------
 
-| id | domain        | is_default | forum_name | signup_token |
-| -- | ------------- | ---------- | ---------- | ------------ |
-| 1  | example.com   | False      | ExForo     |              |
-| 2  | forum.acad.ac | True       | AcadForum  | 0xaadd23     |
+| id | domain        | is_default | forum_name | is_regular_signup_enabled | no_regular_signup_msg | signup_token | is_readonly |
+| -- | ------------- | ---------- | ---------- | ------------------------- | --------------------- | ------------ | ----------- |
+| 1  | example.com   | False      | ExForo     | True                      |                       |              | False       |
+| 2  | forum.acad.ac | True       | AcadForum  | False                     | Contact prof@acad.edu | ddbqeww      | False       |
 
+- `no_regular_signup_msg` is shown to the user if regular signup is disabled. An example message: Contact so-and-so@acad.edu to create an account.
 - `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups.
 
 Users
