@@ -1,10 +1,12 @@
 Domains
 -------
 
-| id | domain        | is_default | forum_name |
-| -- | ------------- | ---------- | ---------- |
-| 1  | example.com   | False      | ExForo     |
-| 2  | forum.acad.ac | True       | AcadForum  |
+| id | domain        | is_default | forum_name | signup_token |
+| -- | ------------- | ---------- | ---------- | ------------ |
+| 1  | example.com   | False      | ExForo     |              |
+| 2  | forum.acad.ac | True       | AcadForum  | 0xaadd23     |
+
+- `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups.
 
 Users
 -----
