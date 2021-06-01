@@ -107,3 +107,7 @@ Config
 | smtp_pass                   | my_passwd |
 | enable_email_notifications  | True      |
 | enable_anon_domain_creation | False     |
+| user_activity_window        | 2         |
+| max_num_activity            | 5         |
+
+- `max_num_activity` is the maximum number of posts a single user can make in `user_activity_window` minutes.
