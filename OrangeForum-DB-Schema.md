@@ -1,15 +1,16 @@
 Domains
 -------
 
-| id | domain        | is_default | forum_name | edit_window | user_activity_window | max_num_activity | is_regular_signup_enabled | no_regular_signup_msg | signup_token | is_readonly | enable_group_sub | enable_topic_autosub | enable_comment_autosub |
-| -- | ------------- | ---------- | ---------- | ----------- | -------------------- | ---------------- | ------------------------- | --------------------- | ------------ | ----------- | ---------------- | -------------------- | ---------------------- |
-| 1  | example.com   | False      | ExForo     | 20          | 2                    | 5                | True                      |                       |              | False       | True             | True                 | True                   |
-| 2  | forum.acad.ac | True       | AcadForum  | 15          | 3                    | 6                | False                     | Contact prof@acad.edu | ddbqeww      | False       | True             | True                 | True                   |
+| id | domain        | is_default | forum_name | edit_window | user_activity_window | max_num_activity | auto_topic_close_days | is_regular_signup_enabled | no_regular_signup_msg | signup_token | is_readonly | enable_group_sub | enable_topic_autosub | enable_comment_autosub |
+| -- | ------------- | ---------- | ---------- | ----------- | -------------------- | ---------------- | --------------------- | ------------------------- | --------------------- | ------------ | ----------- | ---------------- | -------------------- | ---------------------- |
+| 1  | example.com   | False      | ExForo     | 20          | 2                    | 5                | 60                    | True                      |                       |              | False       | True             | True                 | True                   |
+| 2  | forum.acad.ac | True       | AcadForum  | 15          | 3                    | 6                | 120                   | False                     | Contact prof@acad.edu | ddbqeww      | False       | True             | True                 | True                   |
 
 - `no_regular_signup_msg` is shown to the user if regular signup (by clicking on the sign-up button) is disabled and the user attempts to sign-up.
 - `signup_token` is used to create a special "unlisted" URL that can be sent to specific people (say via e-mail) for sign-ups. This is to prevent abuse from bots and to allow only trusted people to signup.
 - `edit_window` is the number of minutes after posting a topic / comment during which it can be edited by non-mod / non-admin users.
 - `max_num_activity` is the maximum number of posts a single user can make in `user_activity_window` minutes.
+- Close topic (make readonly) if inactive for `auto_topic_close_days`.
 
 Users
 -----
