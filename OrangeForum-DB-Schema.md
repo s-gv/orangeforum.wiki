@@ -96,7 +96,12 @@ The extra notes appear as links at the bottom of the page.
 Config
 ------
 
-| key       | value     |
-| --------- | --------- |
-| smtp_host | localhost |
-| smtp_pass | my_passwd |
+| key                         | value     |
+| --------------------------- | --------- |
+| smtp_host                   | localhost |
+| smtp_pass                   | my_passwd |
+| enable_email_notifications  | True      |
+| enable_topic_autosub        | True      |
+| enable_comment_autosub      | True      |
+| enable_group_sub            | True      |
+| enable_anon_domain_creation | False     |
