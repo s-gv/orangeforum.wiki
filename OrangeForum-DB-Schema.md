@@ -12,8 +12,8 @@ Users
 | -- | ---------- | ----------- | -------- | ----------- | ----- | ------------- | ------------------------------- | ------------------- | ---------------------- | --------------- | -------- | --------- | --------- | ----------- | ---------- | ---------- |
 | 1  | 1          | abc@xyz.com | qwerty   | some-hash   | Meeee | False         | False                           |                     | NULL                   |                 | NULL     | NULL      | NULL      | NULL        | 1-Jan-20   | 2-Feb-20   |
 
-Groups
-------
+Categories
+----------
 
 | id | domain_id  | name      | description      | header_msg | order     | is_restricted | is_private | is_readonly | archived_at | created_at | updated_at |
 | -- | ---------- | --------- | ---------------- | ---------- | --------- | ------------- | ---------- | ----------- | ----------- | ---------- | ---------- |
@@ -25,9 +25,9 @@ Groups
 Topics
 ------
 
-| id | title      | content | user_id | group_id | is_sticky | is_readonly | num_comments | activity_at | archived_at | created_at | updated_at |
-| -- | ---------- | ------- | ------- | -------- | --------- | ----------- | ------------ | ----------- | ----------- | ---------- | ---------- |
-| 32 | Topic name | tada    | 1       | 21       | False     | False       | 2            | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
+| id | title      | content | user_id | category_id | is_sticky | is_readonly | num_comments | activity_at | archived_at | created_at | updated_at |
+| -- | ---------- | ------- | ------- | ----------- | --------- | ----------- | ------------ | ----------- | ----------- | ---------- | ---------- |
+| 32 | Topic name | tada    | 1       | 21          | False     | False       | 2            | 21-Jun-21   | NULL        | 21-Apr-21  | 21-Apr-21  |
 
 Comments
 --------
@@ -46,23 +46,23 @@ Sub-comments
 Mods
 ----
 
-| id | user_id | group_id | created_at |
-| -- | ------- | -------- | ---------- |
-| 12 | 1       | 21       | 1-Apr-21   |
+| id | user_id | category_id | created_at |
+| -- | ------- | ----------- | ---------- |
+| 12 | 1       | 21          | 1-Apr-21   |
 
 Admins
 ------
 
-| id | user_id | group_id | created_at |
-| -- | ------- | -------- | ---------- |
-| 13 | 1       | 21       | 1-Apr-21   |
+| id | user_id | category_id | created_at |
+| -- | ------- | ----------- | ---------- |
+| 13 | 1       | 21          | 1-Apr-21   |
 
 White-listed users
 ------------------
 
-| id | user_id | group_id | created_at |
-| -- | ------- | -------- | ---------- |
-| 92 | 1       | 21       | 12-Apr-21  |
+| id | user_id | category_id | created_at |
+| -- | ------- | ----------- | ---------- |
+| 92 | 1       | 21          | 12-Apr-21  |
 
 Group subscriptions
 -------------------
