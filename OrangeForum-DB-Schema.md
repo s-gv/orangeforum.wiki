@@ -15,9 +15,9 @@ Domains
 Users
 -----
 
-| id | domain_id  | email       | username | passwd_hash | about | is_superadmin | is_topic_autosubscribe | is_comment_autosubscribe | is_email_notifications_disabled | num_topics | num_comments | onetime_login_token | onetime_login_token_at | reset_token     | reset_at | num_activity | activity_at | logout_at | banned_at | archived_at | created_at | updated_at |
-| -- | ---------- | ----------- | -------- | ----------- | ----- | ------------- | ---------------------- | ------------------------ | ------------------------------- | ---------- | ------------ | ------------------- | ---------------------- | --------------- | -------- | ------------ | ----------- | --------- | --------- | ----------- | ---------- | ---------- |
-| 1  | 1          | abc@xyz.com | qwerty   | some-hash   | Meeee | False         | True                   | True                     | False                           | 10         | 10           |                     | NULL                   |                 | NULL     | 3            | 3-Apr-21    | NULL      | NULL      | NULL        | 1-Jan-20   | 2-Feb-20   |
+| id | domain_id  | email       | username | passwd_hash | about | is_superadmin | is_topic_autosubscribe | is_comment_autosubscribe | is_email_notifications_disabled | num_topics | num_comments | onetime_login_token | onetime_login_token_at | reset_token     | reset_at | num_activity | activity_at | last_ip | logout_at | banned_at | archived_at | created_at | updated_at |
+| -- | ---------- | ----------- | -------- | ----------- | ----- | ------------- | ---------------------- | ------------------------ | ------------------------------- | ---------- | ------------ | ------------------- | ---------------------- | --------------- | -------- | ------------ | ----------- | ------- | --------- | --------- | ----------- | ---------- | ---------- |
+| 1  | 1          | abc@xyz.com | qwerty   | some-hash   | Meeee | False         | True                   | True                     | False                           | 10         | 10           |                     | NULL                   |                 | NULL     | 3            | 3-Apr-21    | 1.2.4.3 | NULL      | NULL      | NULL        | 1-Jan-20   | 2-Feb-20   |
 
 - `num_activity` is the number of times the user has posted since `activity_at`. After a certain time window (say 15 minutes) has passed, `num_activity` is reset to zero.
 
@@ -101,7 +101,7 @@ Extra notes
 
 The extra notes appear as links at the bottom of the page.
 
-Banned IPS
+Banned IPs
 ----------
 
 | id | domain_id | ip           | created_at |
